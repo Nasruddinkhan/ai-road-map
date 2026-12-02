@@ -19,13 +19,13 @@ Lessons with code have an **Open in Colab** button: click it to run the notebook
 | 3 | [Using AI tools well: prompting basics](phase-1-ai-foundations/lesson-03-using-ai-tools-well-prompting-basics/) | ✅ Done |
 | 4 | [Better prompting: roles, examples, step-by-step, checking answers](phase-1-ai-foundations/lesson-04-better-prompting-roles-examples-step-by-step-check/) | ✅ Done |
 | 5 | [Getting set up: Google Colab and running your first cell](phase-1-ai-foundations/lesson-05-getting-set-up-google-colab-and-running-your-first/) | ✅ Done |
-| 6 | [Python basics: variables, numbers, text, print](phase-1-ai-foundations/lesson-06-python-basics-variables-numbers-text-print/) | 📖 In progress |
+| 6 | [Python basics: variables, numbers, text, print](phase-1-ai-foundations/lesson-06-python-basics-variables-numbers-text-print/) | ✅ Done |
 
 ### Phase 2: Python for AI
 
 | # | Lesson | Status |
 |---|---|---|
-| 7 | [Lists and dictionaries](phase-2-python-for-ai/lesson-07-lists-and-dictionaries/) | ⏳ Upcoming |
+| 7 | [Lists and dictionaries](phase-2-python-for-ai/lesson-07-lists-and-dictionaries/) | 📖 In progress |
 | 8 | [If-statements and loops](phase-2-python-for-ai/lesson-08-if-statements-and-loops/) | ⏳ Upcoming |
 | 9 | [Functions](phase-2-python-for-ai/lesson-09-functions/) | ⏳ Upcoming |
 | 10 | [Using libraries and reading files](phase-2-python-for-ai/lesson-10-using-libraries-and-reading-files/) | ⏳ Upcoming |
