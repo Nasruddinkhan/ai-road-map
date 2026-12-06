@@ -25,8 +25,8 @@ Lessons with code have an **Open in Colab** button: click it to run the notebook
 
 | # | Lesson | Status |
 |---|---|---|
-| 7 | [Lists and dictionaries](phase-2-python-for-ai/lesson-07-lists-and-dictionaries/) | 📖 In progress |
-| 8 | [If-statements and loops](phase-2-python-for-ai/lesson-08-if-statements-and-loops/) | ⏳ Upcoming |
+| 7 | [Lists and dictionaries](phase-2-python-for-ai/lesson-07-lists-and-dictionaries/) | ✅ Done |
+| 8 | [If-statements and loops](phase-2-python-for-ai/lesson-08-if-statements-and-loops/) | 📖 In progress |
 | 9 | [Functions](phase-2-python-for-ai/lesson-09-functions/) | ⏳ Upcoming |
 | 10 | [Using libraries and reading files](phase-2-python-for-ai/lesson-10-using-libraries-and-reading-files/) | ⏳ Upcoming |
 | 11 | [NumPy: working with arrays of numbers](phase-2-python-for-ai/lesson-11-numpy-working-with-arrays-of-numbers/) | ⏳ Upcoming |
