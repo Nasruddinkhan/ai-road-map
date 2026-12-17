@@ -10,7 +10,8 @@ import base64, contextlib, io, json, os, re, sys, tempfile, warnings
 
 src_path, out_path, title, colab_url = sys.argv[1:5]
 out_path = os.path.abspath(out_path)
-src = open(src_path).read()
+with open(src_path) as f:
+    src = f.read()
 parts = re.split(r"^# --- (.+?) ---\n", src, flags=re.M)
 sections = [(parts[i], parts[i + 1].strip()) for i in range(1, len(parts), 2)]
 

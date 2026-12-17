@@ -10,6 +10,8 @@ One folder per phase, one sub-folder per lesson. Each lesson folder has a `READM
 
 Lessons with code have an **Open in Colab** button: click it to run the notebook in your browser, free, with nothing to install. You can also run every lesson's `.py` file on GitHub itself: **Actions** tab → **Run lesson code** → **Run workflow**.
 
+The datasets used by the lessons are in [`datasets/`](datasets/).
+
 ### Phase 1: AI Foundations
 
 | # | Lesson | Status |
@@ -26,14 +28,14 @@ Lessons with code have an **Open in Colab** button: click it to run the notebook
 | # | Lesson | Status |
 |---|---|---|
 | 7 | [Lists and dictionaries](phase-2-python-for-ai/lesson-07-lists-and-dictionaries/) | ✅ Done |
-| 8 | [If-statements and loops](phase-2-python-for-ai/lesson-08-if-statements-and-loops/) | 📖 In progress |
-| 9 | [Functions](phase-2-python-for-ai/lesson-09-functions/) | ⏳ Upcoming |
-| 10 | [Using libraries and reading files](phase-2-python-for-ai/lesson-10-using-libraries-and-reading-files/) | ⏳ Upcoming |
-| 11 | [NumPy: working with arrays of numbers](phase-2-python-for-ai/lesson-11-numpy-working-with-arrays-of-numbers/) | ⏳ Upcoming |
-| 12 | [Pandas: loading and exploring tables of data](phase-2-python-for-ai/lesson-12-pandas-loading-and-exploring-tables-of-data/) | ⏳ Upcoming |
-| 13 | [Pandas: cleaning data](phase-2-python-for-ai/lesson-13-pandas-cleaning-data/) | ⏳ Upcoming |
-| 14 | [Charts with Matplotlib](phase-2-python-for-ai/lesson-14-charts-with-matplotlib/) | ⏳ Upcoming |
-| 15 | [Mini-project: explore a real dataset](phase-2-python-for-ai/lesson-15-mini-project-explore-a-real-dataset/) | ⏳ Upcoming |
+| 8 | [If-statements and loops](phase-2-python-for-ai/lesson-08-if-statements-and-loops/) | ✅ Done |
+| 9 | [Functions](phase-2-python-for-ai/lesson-09-functions/) | ✅ Done |
+| 10 | [Using libraries and reading files](phase-2-python-for-ai/lesson-10-using-libraries-and-reading-files/) | ✅ Done |
+| 11 | [NumPy: working with arrays of numbers](phase-2-python-for-ai/lesson-11-numpy-working-with-arrays-of-numbers/) | ✅ Done |
+| 12 | [Pandas: loading and exploring tables of data](phase-2-python-for-ai/lesson-12-pandas-loading-and-exploring-tables-of-data/) | ✅ Done |
+| 13 | [Pandas: cleaning data](phase-2-python-for-ai/lesson-13-pandas-cleaning-data/) | ✅ Done |
+| 14 | [Charts with Matplotlib](phase-2-python-for-ai/lesson-14-charts-with-matplotlib/) | ✅ Done |
+| 15 | [Mini-project: explore a real dataset](phase-2-python-for-ai/lesson-15-mini-project-explore-a-real-dataset/) | 📖 In progress |
 
 ### Phase 3: Just-enough Math
 
