@@ -22,8 +22,11 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Install libraries used by the lessons
+        run: pip install numpy pandas matplotlib
       - name: Run lesson files
         env:
+          MPLBACKEND: Agg
           LESSON: ${{ github.event.inputs.lesson }}
         run: |
           pattern="lesson-${LESSON:-*}-*/*.py"

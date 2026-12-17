@@ -1,0 +1,26 @@
+order_id,date,city,item,quantity,price,payment
+1001,2026-11-01,Delhi,Masala Chai,2,₹40,UPI
+1002,2026-11-01,delhi,Samosa,3,₹25,Cash
+1003,2026-11-01, Mumbai ,Cold Coffee,1,₹120,Card
+1004,2026-11-02,Mumbai,Masala Chai,,₹40,UPI
+1005,2026-11-02,Pune,Sandwich,2,₹90,upi
+1006,2026-11-02,Pune,Samosa,4,₹25,Cash
+1006,2026-11-02,Pune,Samosa,4,₹25,Cash
+1007,2026-11-03,DELHI,Cold Coffee,2,₹120,Card
+1008,2026-11-03,Jaipur,Masala Chai,1,₹40,
+1009,2026-11-03,Jaipur,Sandwich,-2,₹90,Cash
+1010,2026-11-04,Mumbai,Samosa,6,₹25,UPI
+1011,2026-11-04,Mumbai,Masala Chai,3,₹40,UPI
+1012,2026-11-04,,Sandwich,1,₹90,Card
+1013,2026-11-05,Pune,Cold Coffee,2,₹120,UPI
+1014,2026-11-05,pune,Masala Chai,2,₹40,Cash
+1015,2026-11-05,Delhi,Samosa,5,₹25,UPI
+1016,2026-11-06,Delhi,Sandwich,1,unknown,Card
+1017,2026-11-06,Jaipur,Cold Coffee,1,₹120,UPI
+1018,2026-11-06,Jaipur,Samosa,2,₹25,cash
+1019,2026-11-07,Mumbai,Masala Chai,200,₹40,UPI
+1020,2026-11-07,Mumbai,Sandwich,2,₹90,Card
+1020,2026-11-07,Mumbai,Sandwich,2,₹90,Card
+1021,2026-11-07,Delhi,Cold Coffee,1,₹120,UPI
+1022,2026-11-08,Pune,Masala Chai,3,₹40,Cash
+1023,2026-11-08,Delhi ,Samosa,4,₹25,UPI
